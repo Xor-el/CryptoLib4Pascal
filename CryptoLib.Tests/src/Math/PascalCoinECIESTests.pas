@@ -15,8 +15,8 @@ uses
   TestFramework,
 {$ENDIF FPC}
   ClpIECCommon,
-  ClpIESEngine,
-  ClpIIESEngine,
+  ClpIesEngine,
+  ClpIIesEngine,
   ClpIKeyParser,
   ClpECIESPublicKeyParser,
   ClpIEphemeralKeyPairGenerator,

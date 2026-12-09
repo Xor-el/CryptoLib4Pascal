@@ -31,7 +31,7 @@ uses
   ClpCryptoLibTypes,
   ClpBigInteger,
   ClpECCurve,
-  ClpWnafUtilities,
+  ClpWNafUtilities,
   ClpGlvTypeBParameters,
   ClpGlvTypeBEndomorphism,
   ClpScalarSplitParameters,
