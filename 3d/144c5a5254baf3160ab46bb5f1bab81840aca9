@@ -1,0 +1,41 @@
+CryptoLib.Tests/src/Crypto/DSATests.pas
+  s_671f8b9dad349d::t_a3c0a84dab1610 55
+CryptoLib.Tests/src/Math/ECIESTests.pas
+  s_671f8b9dad349d::t_84169f374030f8 37-38,43-44
+CryptoLib.Tests/src/Math/IESCipherTests.pas
+  s_671f8b9dad349d::t_32f86d0df3f650 46-47
+CryptoLib.Tests/src/Math/PascalCoinECIESTests.pas
+  s_671f8b9dad349d::t_7a3b6fa5699a58 18-19
+CryptoLib.Tests/src/Utils/Vectors/AsymmetricTestVectors.pas
+  s_671f8b9dad349d::t_0e0597bf9ea6c8 39,320
+CryptoLib/src/Asn1/CryptoPro/ClpECGost3410NamedCurves.pas
+  s_671f8b9dad349d::t_6b2fce6c6463ef 35
+CryptoLib/src/Asn1/Sec/ClpSecNamedCurves.pas
+  s_671f8b9dad349d::t_1c2b710e33c970 34
+CryptoLib/src/Asn1/TeleTrust/ClpTeleTrusTNamedCurves.pas
+  s_671f8b9dad349d::t_8e6ba196eaa24a 34
+CryptoLib/src/Asn1/X9/ClpX962NamedCurves.pas
+  s_671f8b9dad349d::t_7b9ffd64838e41 34
+CryptoLib/src/Crypto/ClpBufferedIesCipher.pas
+  s_671f8b9dad349d::t_e96d1b4adf4615 27
+CryptoLib/src/Crypto/EC/ClpCustomNamedCurves.pas
+  s_671f8b9dad349d::t_d40e7583538842 44
+CryptoLib/src/Crypto/Engines/ClpPascalCoinIesEngine.pas
+  s_671f8b9dad349d::t_15b958cb714575 27,36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3d144c5a5254baf3160ab46bb5f1bab81840aca9",
+  "prompts": {},
+  "sessions": {
+    "s_671f8b9dad349d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fcc04a41-f7ad-455d-b9fc-e10bfbd28142",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Ugochukwu Mmaduekwe <ugo4brain@gmail.com>"
+    }
+  }
+}
