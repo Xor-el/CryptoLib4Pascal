@@ -32,7 +32,7 @@ uses
   ClpCryptoLibTypes,
   ClpBigInteger,
   ClpECCurve,
-  ClpWnafUtilities,
+  ClpWNafUtilities,
   ClpIECCommon,
   ClpIAsn1Objects,
   ClpX9ECAsn1Objects,

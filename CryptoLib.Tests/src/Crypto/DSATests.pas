@@ -52,7 +52,7 @@ uses
   ClpTeleTrusTObjectIdentifiers,
   ClpX9ObjectIdentifiers,
   ClpBigInteger,
-  ClpIDSADigestSigner,
+  ClpIDsaDigestSigner,
   ClpX509DsaAsn1Objects,
   ClpIX509DsaAsn1Objects,
   ClpISecureRandom,

@@ -36,7 +36,7 @@ uses
   ClpEncoders,
   FixedSecureRandom,
   ClpIAsymmetricKeyParameter,
-  ClpIDSADigestSigner,
+  ClpIDsaDigestSigner,
   ClpIDsaParameters,
   ClpIECCommon,
   ClpIECParameters,
@@ -317,7 +317,7 @@ type
 implementation
 
 uses
-  ClpDSADigestSigner,
+  ClpDsaDigestSigner,
   ClpDsaSigner,
   ClpIDsaSigner;
 

@@ -24,7 +24,7 @@ uses
   Math,
   SysUtils,
   ClpICipherParameters,
-  ClpIIESEngine,
+  ClpIIesEngine,
   ClpIIesParameters,
   ClpBufferedCipherBase,
   ClpCryptoLibTypes,

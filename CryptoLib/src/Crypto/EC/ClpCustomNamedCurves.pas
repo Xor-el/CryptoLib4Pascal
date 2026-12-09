@@ -41,7 +41,7 @@ uses
   ClpSecT283K1Custom,
   ClpIECCommon,
   ClpIAsn1Objects,
-  ClpWnafUtilities,
+  ClpWNafUtilities,
   ClpScalarSplitParameters,
   ClpIScalarSplitParameters,
   ClpGlvTypeBEndomorphism,
